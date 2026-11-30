@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Vacancy",
+    "title": "1,879Open jobs now84,850 posts",
+    "link": "https://www.freejobalert.com/government-jobs/",
+    "timestamp": "2026-11-30T20:06:34.041738+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "195New jobs5,785 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-11-30T20:06:32.471285+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
     "title": "ITI (15,311 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
     "timestamp": "2026-11-30T19:36:29.678209+00:00"
@@ -34984,19 +34998,5 @@
     "title": "Any Post Graduate (6,511 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
     "timestamp": "2026-10-26T10:06:31.214322+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Graduate (30,191 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-    "timestamp": "2026-10-26T10:06:29.654073+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "B.Tech/B.E (11,672 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
-    "timestamp": "2026-10-26T10:06:28.070457+00:00"
   }
 ]
