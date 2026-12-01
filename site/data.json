@@ -1,6 +1,20 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "1,965Open jobs now93,188 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-01T09:36:17.069657+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "183New jobs2,667 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-01T09:36:15.533863+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Answer Key",
     "title": "UKPSC PCS Answer Key 2026",
     "link": "https://www.freejobalert.com/articles/ukpsc-pcs-answer-key-2026-3086266",
@@ -34984,19 +34998,5 @@
     "title": "12TH (35,020 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
     "timestamp": "2026-10-27T07:36:08.248372+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Upcoming Last Date Alerts(560 jobs closing this week)View All →",
-    "link": "https://www.freejobalert.com/last-date-reminder/",
-    "timestamp": "2026-10-27T07:36:06.580117+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Result",
-    "title": "KUHS Result 2026 Out",
-    "link": "https://www.freejobalert.com/articles/kuhs-result-2026-out-check-ug-and-pg-result-online-3075908",
-    "timestamp": "2026-10-27T07:06:31.510274+00:00"
   }
 ]
