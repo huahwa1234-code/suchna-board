@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Vacancy",
+    "title": "2,078Open jobs now96,689 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-01T17:36:19.449665+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "224New jobs2,817 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-01T17:36:17.954813+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
     "title": "AIIMS Rajkot Various Posts Online Form 2027 (98 Vacancy)",
     "link": "https://www.freejobalert.com/articles/aiims-rajkot-recruitment-2027-senior-resident-non-dm-mch-3086516",
     "timestamp": "2026-12-01T17:06:18.696237+00:00"
@@ -34984,19 +34998,5 @@
     "title": "Any Graduate (30,720 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
     "timestamp": "2026-10-27T15:06:17.867365+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "B.com (2,270 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/bcom-government-jobs/",
-    "timestamp": "2026-10-27T15:06:16.198345+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (38,730 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-10-27T15:06:14.121570+00:00"
   }
 ]
