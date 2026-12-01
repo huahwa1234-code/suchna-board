@@ -1,5 +1,19 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,067Open jobs now96,568 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-01T16:36:20.434077+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "213New jobs2,696 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-01T16:36:18.956639+00:00"
+  },
+  {
     "site": "Sarkari Result",
     "category": "Admit Card",
     "title": "RCFL Management Trainee Admit Card 2026",
@@ -34984,19 +34998,5 @@
     "title": "Any Graduate (30,717 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
     "timestamp": "2026-10-27T14:36:14.722526+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "B.Tech/B.E (11,713 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
-    "timestamp": "2026-10-27T14:36:13.128850+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (38,729 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-10-27T14:36:11.525471+00:00"
   }
 ]
