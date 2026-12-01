@@ -1,5 +1,26 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "1,941Open jobs now93,138 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-01T07:36:43.218437+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Admit Card",
+    "title": "20Admit cards, results & keyslast 24 hrs",
+    "link": "https://www.freejobalert.com#fja-admit",
+    "timestamp": "2026-12-01T07:36:41.686918+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "197New jobs2,835 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-01T07:36:40.174833+00:00"
+  },
+  {
     "site": "UPSC",
     "category": "Vacancy",
     "title": "Recruitment Cases kept on hold on account of Pending Litigations",
@@ -34977,26 +34998,5 @@
     "title": "10TH (20,819 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
     "timestamp": "2026-10-27T05:47:58.583863+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Graduate (30,146 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-    "timestamp": "2026-10-27T05:36:06.741958+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (38,047 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-10-27T05:36:04.857734+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Result",
-    "title": "Kerala NEET PG State Merit List 2026 Out",
-    "link": "https://www.freejobalert.com/articles/kerala-neet-pg-state-merit-list-2026-3075871",
-    "timestamp": "2026-10-27T05:06:17.668133+00:00"
   }
 ]
