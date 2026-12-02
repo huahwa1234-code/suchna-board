@@ -1,5 +1,19 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,187Open jobs now96,481 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-02T16:36:17.576771+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "237New jobs3,278 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-02T16:36:15.959680+00:00"
+  },
+  {
     "site": "IBPS",
     "category": "Vacancy",
     "title": "SBIRecruitment of SCO (Rajbhasha Adhikari (JMGS-I))Registration From30-Nov-2026",
@@ -34984,19 +34998,5 @@
     "title": "B.Tech/B.E (9,740 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
     "timestamp": "2026-10-28T14:05:59.600887+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (37,039 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-10-28T14:05:57.973267+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "12TH (35,303 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
-    "timestamp": "2026-10-28T14:05:56.216169+00:00"
   }
 ]
