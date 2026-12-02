@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Vacancy",
+    "title": "2,077Open jobs now94,925 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-02T09:06:23.109414+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "218New jobs2,784 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-02T09:06:21.504235+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
     "title": "WBSEDCL Various Posts Recruitment 2026 (37 Vacancy)",
     "link": "https://www.freejobalert.com/articles/wbsedcl-recruitment-2026-security-supervisor-security-officer-3086747",
     "timestamp": "2026-12-02T08:36:12.671214+00:00"
@@ -34984,19 +34998,5 @@
     "title": "B.Tech/B.E (9,542 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
     "timestamp": "2026-10-28T08:06:09.470357+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "ITI (11,056 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
-    "timestamp": "2026-10-28T08:06:07.947101+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (36,568 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-10-28T08:06:06.388937+00:00"
   }
 ]
