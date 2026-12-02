@@ -1,6 +1,20 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,156Open jobs now96,277 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-02T13:35:51.500597+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "217New jobs3,126 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-02T13:35:49.858915+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Admit Card",
     "title": "UPSSSC Excise Constable PET Admit Card 2026",
     "link": "https://www.freejobalert.com/articles/upsssc-excise-constable-pet-admit-card-2026-3086933",
@@ -34984,19 +34998,5 @@
     "title": "10TH (20,956 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
     "timestamp": "2026-10-28T12:35:47.583434+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Result",
-    "title": "VMOU Result 2026 Out",
-    "link": "https://www.freejobalert.com/articles/vmou-result-2026-out-check-ma-and-diploma-result-online-3076522",
-    "timestamp": "2026-10-28T12:06:16.740052+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (36,760 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-10-28T12:06:15.053252+00:00"
   }
 ]
