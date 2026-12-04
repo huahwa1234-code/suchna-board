@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Vacancy",
+    "title": "2,213Open jobs now94,920 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-04T09:36:14.887472+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "166New jobs4,604 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-04T09:36:13.324201+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
     "title": "TNPSC Various Posts Online Form 2027 (1166 Vacancy)",
     "link": "https://www.freejobalert.com/articles/tnpsc-recruitment-2027-assistant-engineer-and-chemist-3087596",
     "timestamp": "2026-12-04T09:06:20.775164+00:00"
@@ -34984,19 +34998,5 @@
     "title": "B.Tech/B.E (9,489 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
     "timestamp": "2026-10-30T10:35:36.622823+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (35,587 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-10-30T10:35:35.092952+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (35,482 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-10-30T10:06:15.347576+00:00"
   }
 ]
