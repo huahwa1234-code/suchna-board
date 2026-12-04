@@ -1,6 +1,20 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,299Open jobs now96,700 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-04T13:36:11.591027+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "171New jobs5,130 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-04T13:36:10.025481+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Result",
     "title": "SPPU Result 2026 Out",
     "link": "https://www.freejobalert.com/articles/sppu-result-2026-out-check-bcom-and-msc-results-online-3087769",
@@ -34984,19 +34998,5 @@
     "title": "ITI (10,830 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
     "timestamp": "2026-10-30T13:06:24.894480+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (35,844 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-10-30T13:06:23.323492+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Result",
-    "title": "Calicut University MA Revaluation Result 2026",
-    "link": "https://www.freejobalert.com/articles/calicut-university-result-2026-out-check-pg-diploma-and-ma-revaluation-results-released-3077194",
-    "timestamp": "2026-10-30T12:36:09.018712+00:00"
   }
 ]
