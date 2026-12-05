@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Vacancy",
+    "title": "2,230Open jobs now83,720 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-05T09:35:53.241042+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "203New jobs2,942 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-05T09:35:51.665899+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
     "title": "Upcoming Last Date Alerts(748 jobs closing this week)View All →",
     "link": "https://www.freejobalert.com/last-date-reminder/",
     "timestamp": "2026-12-05T09:06:16.924491+00:00"
@@ -34984,19 +34998,5 @@
     "title": "B.Tech/B.E (8,881 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
     "timestamp": "2026-10-31T05:06:08.959550+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (35,361 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-10-31T05:06:07.264435+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "12TH (34,188 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
-    "timestamp": "2026-10-31T05:06:05.574937+00:00"
   }
 ]
