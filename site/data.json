@@ -1,6 +1,20 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Admit Card",
+    "title": "12Admit cards, results & keyslast 24 hrs",
+    "link": "https://www.freejobalert.com#fja-admit",
+    "timestamp": "2026-12-06T11:06:02.692109+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "35New jobs326 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-06T11:06:01.001285+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Vacancy",
     "title": "District Programme Officer, Mahoba Anganwadi Worker Online Form 2026 (150 Vacancy)",
     "link": "https://www.freejobalert.com/articles/district-programme-officer-mahoba-anganwadi-worker-recruitment-2026-3088160",
@@ -34984,19 +34998,5 @@
     "title": "Any Graduate (30,335 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
     "timestamp": "2026-10-31T12:06:05.212925+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (38,459 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-10-31T12:06:03.526947+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "8TH (4,576 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/8th-pass-government-jobs/",
-    "timestamp": "2026-10-31T12:06:01.964468+00:00"
   }
 ]
