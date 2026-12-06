@@ -1,6 +1,27 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,162Open jobs now79,076 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-06T12:01:21.225081+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Admit Card",
+    "title": "3Admit cards, results & keyslast 24 hrs",
+    "link": "https://www.freejobalert.com#fja-admit",
+    "timestamp": "2026-12-06T12:01:19.621268+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "27New jobs308 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-06T12:01:18.020763+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Admit Card",
     "title": "6Admit cards, results & keyslast 24 hrs",
     "link": "https://www.freejobalert.com#fja-admit",
@@ -34977,26 +34998,5 @@
     "title": "KPSC FDA SDA Syllabus 2026",
     "link": "https://www.freejobalert.com/articles/kpsc-fda-sda-syllabus-and-exam-pattern-3077580",
     "timestamp": "2026-10-31T12:06:13.193665+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Syllabus",
-    "title": "WBPSC ICDS Syllabus 2026",
-    "link": "https://www.freejobalert.com/articles/wbpsc-icds-syllabus-and-exam-pattern-3077584",
-    "timestamp": "2026-10-31T12:06:11.595746+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Result",
-    "title": "HPRCA Assistant Staff Nurse Result 2026",
-    "link": "https://www.freejobalert.com/articles/hprca-assistant-staff-nurse-result-2026-released-3077577",
-    "timestamp": "2026-10-31T12:06:09.962587+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Result",
-    "title": "HPRCA JE Final Result 2026",
-    "link": "https://www.freejobalert.com/articles/hprca-je-final-result-2026-3077589",
-    "timestamp": "2026-10-31T12:06:08.384597+00:00"
   }
 ]
