@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Admit Card",
+    "title": "0Admit cards, results & keyslast 24 hrs",
+    "link": "https://www.freejobalert.com#fja-admit",
+    "timestamp": "2026-12-06T13:05:59.800187+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "20New jobs285 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-06T13:05:58.168979+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Admit Card",
     "title": "1Admit cards, results & keyslast 24 hrs",
     "link": "https://www.freejobalert.com#fja-admit",
     "timestamp": "2026-12-06T12:35:51.015729+00:00"
@@ -34984,19 +34998,5 @@
     "title": "12TH (37,387 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
     "timestamp": "2026-10-31T12:35:47.171331+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Upcoming Last Date Alerts(522 jobs closing this week)View All →",
-    "link": "https://www.freejobalert.com/last-date-reminder/",
-    "timestamp": "2026-10-31T12:35:45.605787+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Result",
-    "title": "KSOU Re-Valuation Result 2026 Out",
-    "link": "https://www.freejobalert.com/articles/ksou-re-valuation-result-2026-out-check-pg-result-online-3077579",
-    "timestamp": "2026-10-31T12:06:16.384543+00:00"
   }
 ]
