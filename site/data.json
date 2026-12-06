@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Admit Card",
+    "title": "6Admit cards, results & keyslast 24 hrs",
+    "link": "https://www.freejobalert.com#fja-admit",
+    "timestamp": "2026-12-06T11:35:48.290946+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "34New jobs324 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-06T11:35:46.757288+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Admit Card",
     "title": "12Admit cards, results & keyslast 24 hrs",
     "link": "https://www.freejobalert.com#fja-admit",
     "timestamp": "2026-12-06T11:06:02.692109+00:00"
@@ -34984,19 +34998,5 @@
     "title": "HPRCA JE Final Result 2026",
     "link": "https://www.freejobalert.com/articles/hprca-je-final-result-2026-3077589",
     "timestamp": "2026-10-31T12:06:08.384597+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Post Graduate (6,000 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
-    "timestamp": "2026-10-31T12:06:06.783810+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Graduate (30,335 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-    "timestamp": "2026-10-31T12:06:05.212925+00:00"
   }
 ]
