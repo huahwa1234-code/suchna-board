@@ -1,5 +1,19 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,099Open jobs now76,911 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-07T19:06:28.132660+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "147New jobs1,116 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-07T19:06:26.588218+00:00"
+  },
+  {
     "site": "IBPS",
     "category": "Vacancy",
     "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
@@ -34984,19 +34998,5 @@
     "title": "Railway RRB NTPC 10+2 UG Level CBT II Answer Key 2026 | CEN 07/2025",
     "link": "https://www.sarkariresult.com/railway/rrb-ntpc-ug-07-2025/",
     "timestamp": "2026-11-01T20:08:20.091691+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Answer Key",
-    "title": "ISRO ICRB Assistant and Other Post Answer Key 2026",
-    "link": "https://www.sarkariresult.com/2026/isro-various-post-jul26/",
-    "timestamp": "2026-11-01T20:08:18.601243+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Answer Key",
-    "title": "UPESSC UP Principal Answer Key 2026",
-    "link": "https://www.sarkariresult.com/2026/upessc-principal-02-2026/",
-    "timestamp": "2026-11-01T20:08:16.982806+00:00"
   }
 ]
