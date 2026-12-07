@@ -1,5 +1,19 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,154Open jobs now78,868 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-07T10:06:41.566435+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "62New jobs536 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-07T10:06:39.835737+00:00"
+  },
+  {
     "site": "Sarkari Result",
     "category": "Answer Key",
     "title": "NCRTC Operations & Maintenance Staff Various Post Answer key 2026",
@@ -34984,19 +34998,5 @@
     "title": "Result",
     "link": "https://www.sarkariresult.com/result/",
     "timestamp": "2026-11-01T20:06:30.019465+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Admit Card",
-    "title": "UPSSSC PET 2026 Admit Card",
-    "link": "https://www.sarkariresult.com/2026/upsssc-pet-exam-jun26/",
-    "timestamp": "2026-11-01T20:06:28.544504+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Vacancy",
-    "title": "UP TGT Teacher 2026 Apply Online",
-    "link": "https://www.sarkariresult.com/2026/upessc-up-tgt-07-2026/",
-    "timestamp": "2026-11-01T20:06:27.060800+00:00"
   }
 ]
