@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Vacancy",
+    "title": "2,221Open jobs now79,520 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-07T15:36:15.780075+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "125New jobs1,027 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-07T15:36:14.195240+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
     "title": "2,219Open jobs now79,518 posts",
     "link": "https://www.freejobalert.com/latest-notifications/",
     "timestamp": "2026-12-07T15:05:52.496396+00:00"
@@ -34984,19 +34998,5 @@
     "title": "SKAU Kurukshetra Non Teaching Clerk Admit Card 2026",
     "link": "https://www.sarkariresult.com/2026/skau-non-teaching-post-july26/",
     "timestamp": "2026-11-01T20:07:49.973019+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Admit Card",
-    "title": "Railway RRB Section Controller Admit Card 2026",
-    "link": "https://www.sarkariresult.com/2026/rrb-section-controller-03-2026/",
-    "timestamp": "2026-11-01T20:07:48.497113+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Admit Card",
-    "title": "SSC Combined Graduate Level CGL 2026 Tier I Admit Card",
-    "link": "https://www.sarkariresult.com/ssc/ssc-cgl-2026/",
-    "timestamp": "2026-11-01T20:07:46.998785+00:00"
   }
 ]
