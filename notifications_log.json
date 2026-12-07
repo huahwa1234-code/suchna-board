@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Vacancy",
+    "title": "2,238Open jobs now79,599 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-07T18:05:58.448154+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "142New jobs1,106 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-07T18:05:56.782649+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
     "title": "2,235Open jobs now79,590 posts",
     "link": "https://www.freejobalert.com/latest-notifications/",
     "timestamp": "2026-12-07T17:35:37.003017+00:00"
@@ -34984,19 +34998,5 @@
     "title": "Rajasthan State Eligibility Test SET Answer Key 2026",
     "link": "https://www.sarkariresult.com/2026/rajasthan-set-jun/",
     "timestamp": "2026-11-01T20:08:06.439018+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Answer Key",
-    "title": "MPESB Group 2 Sub Group 4 Patwari and Other Post Answer Key 2026",
-    "link": "https://www.sarkariresult.com/2026/mpesb-group2-subgroup-4-aug26/",
-    "timestamp": "2026-11-01T20:08:04.943322+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Answer Key",
-    "title": "SSC Selection Post 14th Answer Key 2026",
-    "link": "https://www.sarkariresult.com/ssc/ssc-selection-post-14th-2026/",
-    "timestamp": "2026-11-01T20:08:03.456955+00:00"
   }
 ]
