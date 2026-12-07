@@ -1,5 +1,19 @@
 [
   {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
+    "link": "https://www.ibps.in/services/",
+    "timestamp": "2026-12-07T19:01:45.732320+00:00"
+  },
+  {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "RECRUITMENT EXAMS",
+    "link": "https://www.ibps.in/recruitment/",
+    "timestamp": "2026-12-07T19:01:44.220820+00:00"
+  },
+  {
     "site": "FreeJobAlert",
     "category": "Vacancy",
     "title": "7 DAYS LEFTJRHMS Community Health Officer Online Form 2026 (1038 Vacancy)",
@@ -34984,19 +34998,5 @@
     "title": "UPESSC UP Principal Answer Key 2026",
     "link": "https://www.sarkariresult.com/2026/upessc-principal-02-2026/",
     "timestamp": "2026-11-01T20:08:16.982806+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Answer Key",
-    "title": "Indian Air Force Airmen Group Y Medical Assistant INET 02/2027 Answer Key",
-    "link": "https://www.sarkariresult.com/2026/indian-air-force-medical-assistant/",
-    "timestamp": "2026-11-01T20:08:15.506488+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Answer Key",
-    "title": "Indian Airforce Agniveervayu Intake 02/2027 Answer Key 2026",
-    "link": "https://www.sarkariresult.com/force/indian-airforce-agniveervayu-02-2027/",
-    "timestamp": "2026-11-01T20:08:14.035198+00:00"
   }
 ]
