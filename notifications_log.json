@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Vacancy",
+    "title": "2,173Open jobs now78,512 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-08T10:06:02.269670+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "169New jobs2,342 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-08T10:06:00.587341+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
     "title": "2,171Open jobs now78,506 posts",
     "link": "https://www.freejobalert.com/latest-notifications/",
     "timestamp": "2026-12-08T09:35:46.728802+00:00"
@@ -34984,19 +34998,5 @@
     "title": "Sarkari Result",
     "link": "https://www.sarkariresult.com/result/",
     "timestamp": "2026-11-01T20:09:59.917745+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Admit Card",
-    "title": "Sarkari Result Admit Cards",
-    "link": "https://www.sarkariresult.com/admitcard/",
-    "timestamp": "2026-11-01T20:09:58.444241+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Vacancy",
-    "title": "Latest Sarkari Job",
-    "link": "https://www.sarkariresult.com/latestjob/",
-    "timestamp": "2026-11-01T20:09:56.965276+00:00"
   }
 ]
