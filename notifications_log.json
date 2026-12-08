@@ -1,5 +1,40 @@
 [
   {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "RBIRecruitment for the Post of OfficersRegistration From04-Dec-2026",
+    "link": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+    "timestamp": "2026-12-08T12:31:46.872052+00:00"
+  },
+  {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "DPARecruitment of AEE and ATMRegistration From05-Dec-2026",
+    "link": "https://ibpsreg.ibps.in/dpaaaesep26/",
+    "timestamp": "2026-12-08T12:31:45.200157+00:00"
+  },
+  {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "IPPBRecruitment of Cyber Security ExpertsRegistration From05-Dec-2026",
+    "link": "https://ibpsreg.ibps.in/ippbcsenov26/",
+    "timestamp": "2026-12-08T12:31:43.516997+00:00"
+  },
+  {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "RCFRecruitment of Various PostsRegistration From05-Dec-2026",
+    "link": "https://ibpsreg.ibps.in/rcfvpjul26/",
+    "timestamp": "2026-12-08T12:31:41.645178+00:00"
+  },
+  {
+    "site": "IBPS",
+    "category": "Result",
+    "title": "Result Status of Online Main Examination for CRP-SPL-XVI",
+    "link": "http://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
+    "timestamp": "2026-12-08T12:31:39.768634+00:00"
+  },
+  {
     "site": "FreeJobAlert",
     "category": "Vacancy",
     "title": "DCPU Katihar Support Person Offline Form 2027 (40 Vacancy)",
@@ -34963,40 +34998,5 @@
     "title": "MRPL Assistant Engineer Result 2026",
     "link": "https://www.freejobalert.com/articles/mrpl-assistant-engineer-result-2026-3077695",
     "timestamp": "2026-11-02T06:06:15.180111+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Graduate (29,065 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-    "timestamp": "2026-11-02T06:06:13.369289+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Result",
-    "title": "Osmania University D.Pharm Results 2026 Out",
-    "link": "https://www.freejobalert.com/articles/osmania-university-dpharm-results-2026-out-direct-link-to-check-results-online-3077688",
-    "timestamp": "2026-11-02T05:06:12.473061+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Graduate (29,066 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-    "timestamp": "2026-11-02T05:06:10.726340+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Admit Card",
-    "title": "Bihar SLET Dummy Admit Card 2026",
-    "link": "https://www.freejobalert.com/articles/bihar-slet-dummy-admit-card-2026-3077687",
-    "timestamp": "2026-11-02T04:36:04.874302+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Answer Key",
-    "title": "MH SET Answer Key 2026",
-    "link": "https://www.freejobalert.com/articles/mh-set-answer-key-2026-3077684",
-    "timestamp": "2026-11-02T04:36:03.297462+00:00"
   }
 ]
