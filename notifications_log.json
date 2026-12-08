@@ -1,5 +1,19 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,247Open jobs now80,322 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-08T16:35:54.206226+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "157New jobs3,694 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-08T16:35:52.709815+00:00"
+  },
+  {
     "site": "Sarkari Result",
     "category": "Answer Key",
     "title": "Railway RRB Paramedical CEN 05/2026 Answer Key",
@@ -34984,19 +34998,5 @@
     "title": "NEIAFMR Various Post Answer Key 2026",
     "link": "https://www.freejobalert.com/articles/neiafmr-various-post-answer-key-2026-3077735",
     "timestamp": "2026-11-02T07:35:40.314264+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "OUAT Various Posts Offline Form 2026 (23 Vacancy)",
-    "link": "https://www.freejobalert.com/articles/ouat-recruitment-2026-apply-offline-for-23-assistant-professor-associate-professor-posts-3077734",
-    "timestamp": "2026-11-02T07:35:38.674129+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Result",
-    "title": "APPSC CCE Prelims Result 2026",
-    "link": "https://www.freejobalert.com/articles/appsc-cce-prelims-result-2026-3077739",
-    "timestamp": "2026-11-02T07:35:37.033143+00:00"
   }
 ]
