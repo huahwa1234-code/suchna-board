@@ -1,6 +1,20 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,155Open jobs now78,406 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-08T07:35:55.949378+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "167New jobs2,316 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-08T07:35:54.374187+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Admit Card",
     "title": "UGC NET Admit Card 2026 Out",
     "link": "https://www.freejobalert.com/articles/ugc-net-admit-card-2026-check-december-exam-hall-ticket-release-date-online-3087554",
@@ -34984,19 +34998,5 @@
     "title": "SAV Jamui Bihar Class VI 6th Admission Online Form 2027",
     "link": "https://www.sarkariresult.com/2026/sav-class-6th-admission-august26/",
     "timestamp": "2026-11-01T20:09:37.537320+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Admission",
-    "title": "NEET UG 2026 Online Counselling",
-    "link": "https://www.sarkariresult.com/2026/nta-neet-ug-2026/",
-    "timestamp": "2026-11-01T20:09:36.062767+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Admission",
-    "title": "NVS Class 6th Admissions Online Form 2027 Date Extended",
-    "link": "https://www.sarkariresult.com/2026/nvs-class-6th-admission-july26/",
-    "timestamp": "2026-11-01T20:09:34.578937+00:00"
   }
 ]
