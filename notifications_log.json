@@ -1,6 +1,20 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,190Open jobs now80,419 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-09T08:36:03.034113+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "160New jobs3,267 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-09T08:36:01.487313+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Result",
     "title": "Calicut University PG Result 2026 Out",
     "link": "https://www.freejobalert.com/articles/calicut-university-pg-result-2026-out-check-ma-and-msc-result-online-3088969",
@@ -34984,19 +34998,5 @@
     "title": "MCC NEET UG Counselling 2026",
     "link": "https://www.freejobalert.com/articles/mcc-neet-ug-counselling-2026-special-stray-vacancy-registration-3077869",
     "timestamp": "2026-11-02T12:06:22.354897+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "JSHPS Various Posts Online Form 2026 (637 Vacancy)",
-    "link": "https://www.freejobalert.com/articles/jshps-recruitment-2026-apply-online-for-637-assistant-deo-and-more-posts-3077868",
-    "timestamp": "2026-11-02T12:06:20.691000+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Post Graduate (6,501 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
-    "timestamp": "2026-11-02T12:06:19.135287+00:00"
   }
 ]
