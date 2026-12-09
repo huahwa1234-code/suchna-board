@@ -1,6 +1,20 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,248Open jobs now80,958 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-09T12:36:05.152155+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "158New jobs1,955 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-09T12:36:03.516462+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Result",
     "title": "Gurugram University Result 2026 Out",
     "link": "https://www.freejobalert.com/articles/gurugram-university-result-2026-out-check-barch-and-re-evaluation-result-online-3089094",
@@ -34984,19 +34998,5 @@
     "title": "Any Post Graduate (8,975 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
     "timestamp": "2026-11-02T17:30:47.905864+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Answer Key",
-    "title": "UPSSSC PET 2026 Answer Key",
-    "link": "https://www.sarkariresult.com/2026/upsssc-pet-exam-jun26/",
-    "timestamp": "2026-11-02T17:06:59.380230+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Result",
-    "title": "Indian Bank Specialist Officer SO Result 2026 | Score Card | Interview Details",
-    "link": "https://www.sarkariresult.com/bank/indian-bank-so-apr26/",
-    "timestamp": "2026-11-02T17:06:57.669667+00:00"
   }
 ]
