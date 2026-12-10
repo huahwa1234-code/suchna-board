@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Vacancy",
+    "title": "2,322Open jobs now87,495 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-10T16:06:05.487428+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "146New jobs6,509 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-10T16:06:03.669597+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
     "title": "SIHFW Various Posts Offline Form 2026 (252 Vacancy)",
     "link": "https://www.freejobalert.com/articles/sihfw-recruitment-2026-midwifery-educator-3089543",
     "timestamp": "2026-12-10T15:35:56.952856+00:00"
@@ -34984,19 +34998,5 @@
     "title": "Any Post Graduate (6,525 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
     "timestamp": "2026-11-04T04:35:51.434328+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Graduate (29,485 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-    "timestamp": "2026-11-04T04:35:49.809824+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "ITI (16,203 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
-    "timestamp": "2026-11-04T04:35:48.144403+00:00"
   }
 ]
