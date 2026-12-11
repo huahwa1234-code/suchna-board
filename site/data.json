@@ -1,5 +1,12 @@
 [
   {
+    "site": "IBPS",
+    "category": "Result",
+    "title": "Result Status of Online Preliminary Examination for CRP-RRBs-XV-Officer Scale-I",
+    "link": "http://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
+    "timestamp": "2026-12-11T12:32:15.978836+00:00"
+  },
+  {
     "site": "FreeJobAlert",
     "category": "Vacancy",
     "title": "Ordnance Factory Khamari Tenure Based DBW (Danger Building Worker) Offline Form 2026 (54 Vacancy)",
@@ -34991,12 +34998,5 @@
     "title": "Any Graduate (31,610 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
     "timestamp": "2026-11-04T12:06:09.400552+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "B.com (4,927 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/bcom-government-jobs/",
-    "timestamp": "2026-11-04T12:06:07.810908+00:00"
   }
 ]
