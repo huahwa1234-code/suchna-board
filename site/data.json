@@ -1,5 +1,19 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,206Open jobs now76,847 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-12T09:05:58.683235+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "173New jobs1,041 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-12T09:05:57.176795+00:00"
+  },
+  {
     "site": "Sarkari Result",
     "category": "Admit Card",
     "title": "UPESSC UP PGT Teacher Admit Card 2026",
@@ -34984,19 +34998,5 @@
     "title": "ITI (16,551 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
     "timestamp": "2026-11-05T05:05:49.492795+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (37,752 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-11-05T05:05:47.903298+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Admit Card",
-    "title": "IGNOU Hall Ticket December 2026 Out",
-    "link": "https://www.freejobalert.com/articles/ignou-hall-ticket-december-2026-out-download-online-3078743",
-    "timestamp": "2026-11-05T04:36:14.350182+00:00"
   }
 ]
