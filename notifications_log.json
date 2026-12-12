@@ -1,5 +1,19 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,221Open jobs now77,026 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-12T12:05:48.215219+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "126New jobs776 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-12T12:05:46.666199+00:00"
+  },
+  {
     "site": "UPPSC",
     "category": "Answer Key",
     "title": "NOTICE REGARDING ANSWER KEY FOR ADVT. NO. A-1/E-1/2026, COMBINED STATE / UPPER SUBORDINATE SERVICES (PRE.) EXAMINATION - 2026",
@@ -34984,19 +34998,5 @@
     "title": "10TH (23,028 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
     "timestamp": "2026-11-05T06:06:02.931848+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Result",
-    "title": "Calicut University Result 2026 Out",
-    "link": "https://www.freejobalert.com/articles/calicut-university-result-2026-out-check-pg-results-online-3078752",
-    "timestamp": "2026-11-05T05:36:14.261452+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Result",
-    "title": "Kashmir University Result 2026 Out",
-    "link": "https://www.freejobalert.com/articles/kashmir-university-imba-result-2026-out-check-3rd-semester-result-online-3078467",
-    "timestamp": "2026-11-05T05:36:12.746755+00:00"
   }
 ]
