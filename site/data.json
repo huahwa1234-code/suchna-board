@@ -1,6 +1,20 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Admit Card",
+    "title": "4Admit cards, results & keyslast 24 hrs",
+    "link": "https://www.freejobalert.com#fja-admit",
+    "timestamp": "2026-12-13T05:05:43.934344+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "50New jobs416 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-13T05:05:42.349896+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Vacancy",
     "title": "52New jobs418 posts · last 24 hrs",
     "link": "https://www.freejobalert.com/new-updates/",
@@ -34984,19 +34998,5 @@
     "title": "Orissa High Court District Judge Online Form 2026 (38 Vacancy)",
     "link": "https://www.freejobalert.com/articles/orissa-high-court-district-judge-recruitment-2026-3078831",
     "timestamp": "2026-11-05T07:35:42.365752+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Result",
-    "title": "RRC NWR Various Level-1 Posts Result 2026",
-    "link": "https://www.freejobalert.com/articles/rrc-nwr-various-level-1-posts-result-2026-3078822",
-    "timestamp": "2026-11-05T07:35:40.785340+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Admit Card",
-    "title": "APPSC Assistant Professor Admit Card 2026",
-    "link": "https://www.freejobalert.com/articles/appsc-assistant-professor-admit-card-2026-3078832",
-    "timestamp": "2026-11-05T07:35:39.184613+00:00"
   }
 ]
