@@ -1,6 +1,20 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Admit Card",
+    "title": "2Admit cards, results & keyslast 24 hrs",
+    "link": "https://www.freejobalert.com#fja-admit",
+    "timestamp": "2026-12-13T11:35:29.918395+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "21New jobs178 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-13T11:35:28.144385+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Vacancy",
     "title": "Upcoming Last Date Alerts(913 jobs closing this week)View All →",
     "link": "https://www.freejobalert.com/last-date-reminder/",
@@ -34984,19 +34998,5 @@
     "title": "Upcoming Last Date Alerts(502 jobs closing this week)View All →",
     "link": "https://www.freejobalert.com/last-date-reminder/",
     "timestamp": "2026-11-05T10:35:47.092067+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Post Graduate (6,719 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
-    "timestamp": "2026-11-05T10:06:00.617568+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Graduate (29,185 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-    "timestamp": "2026-11-05T10:05:59.056902+00:00"
   }
 ]
