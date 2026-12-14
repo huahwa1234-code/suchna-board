@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Vacancy",
+    "title": "2,123Open jobs now70,619 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-14T21:08:18.104885+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "153New jobs1,753 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-14T21:08:16.545048+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
     "title": "2,122Open jobs now70,617 posts",
     "link": "https://www.freejobalert.com/latest-notifications/",
     "timestamp": "2026-12-14T20:08:43.141590+00:00"
@@ -34984,19 +34998,5 @@
     "title": "12TH (38,767 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
     "timestamp": "2026-11-06T07:06:26.827878+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "10TH (26,762 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
-    "timestamp": "2026-11-06T07:06:25.158088+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "IOCL Apprentice Online Form 2026 (500 Vacancy)",
-    "link": "https://www.freejobalert.com/articles/iocl-apprentice-recruitment-2026-3079245",
-    "timestamp": "2026-11-06T07:06:23.408745+00:00"
   }
 ]
