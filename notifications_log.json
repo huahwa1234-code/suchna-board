@@ -1,5 +1,19 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,147Open jobs now75,585 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-16T10:08:46.175284+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "190New jobs3,025 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-16T10:08:44.443306+00:00"
+  },
+  {
     "site": "Sarkari Result",
     "category": "Admit Card",
     "title": "UPSSSC UP Vidhan Bhawan Guard / Fireman Admit Card 2026 | Advt. No. 09-Exam/2026",
@@ -34984,19 +34998,5 @@
     "title": "Any Graduate (34,356 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
     "timestamp": "2026-11-07T11:06:06.520076+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (40,704 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-11-07T10:35:52.317546+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "12TH (43,663 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
-    "timestamp": "2026-11-07T10:35:50.682733+00:00"
   }
 ]
