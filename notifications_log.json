@@ -1,6 +1,13 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "219New jobs2,176 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-17T13:08:27.732473+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Admit Card",
     "title": "PSPCL CRA 314/26 Admit Card 2026",
     "link": "https://www.freejobalert.com/articles/pspcl-cra-314-26-admit-card-2026-3091677",
@@ -34991,12 +34998,5 @@
     "title": "Any Post Graduate (8,459 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
     "timestamp": "2026-11-09T19:36:00.913456+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Graduate (34,605 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-    "timestamp": "2026-11-09T19:35:59.195923+00:00"
   }
 ]
