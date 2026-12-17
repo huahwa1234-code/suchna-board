@@ -1,5 +1,33 @@
 [
   {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "NSELDirect Recruitment of Various PostsRegistration From09-Dec-2026",
+    "link": "https://ibpsreg.ibps.in/nseclnove26/",
+    "timestamp": "2026-12-17T13:31:48.233497+00:00"
+  },
+  {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "CRNSSBLRecruitment of Junior Officers (Clerical Grade)Registration From12-Dec-2026",
+    "link": "https://ibpsreg.ibps.in/crnssbloct26/",
+    "timestamp": "2026-12-17T13:31:46.670649+00:00"
+  },
+  {
+    "site": "IBPS",
+    "category": "Admit Card",
+    "title": "Online Exam Call Letter for CRP-RRBs-XV-Officer Scale-I, II & III",
+    "link": "https://www.ibps.in/index.php/rural-bank-xv/",
+    "timestamp": "2026-12-17T13:31:45.068522+00:00"
+  },
+  {
+    "site": "IBPS",
+    "category": "Result",
+    "title": "Result Status of Online Preliminary Examination for CRP-CSA-XVI",
+    "link": "http://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
+    "timestamp": "2026-12-17T13:31:43.490313+00:00"
+  },
+  {
     "site": "FreeJobAlert",
     "category": "Vacancy",
     "title": "219New jobs2,176 posts · last 24 hrs",
@@ -34970,33 +34998,5 @@
     "title": "Any Post Graduate (8,456 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
     "timestamp": "2026-11-10T04:36:02.383085+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "B.Tech/B.E (12,177 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
-    "timestamp": "2026-11-10T04:36:00.856747+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (39,779 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-11-10T04:35:59.208475+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "10TH (31,758 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
-    "timestamp": "2026-11-10T03:06:00.692415+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Post Graduate (8,459 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
-    "timestamp": "2026-11-09T19:36:00.913456+00:00"
   }
 ]
