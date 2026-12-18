@@ -1,6 +1,20 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,315Open jobs now76,997 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-18T12:35:57.871831+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "152New jobs2,573 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-18T12:35:56.118046+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Result",
     "title": "RRB Section Controller Result 2026 Out",
     "link": "https://www.freejobalert.com/articles/rrb-section-controller-result-2026-out-3091987",
@@ -34984,19 +34998,5 @@
     "title": "Diploma (39,641 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
     "timestamp": "2026-11-10T19:15:37.678011+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "JMI Various Posts Online Form 2026 (85 Vacancy)",
-    "link": "https://www.freejobalert.com/articles/jmi-recruitment-2026-udc-urdu-typist-assistant-3080083",
-    "timestamp": "2026-11-10T19:06:40.933471+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Graduate (34,846 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-    "timestamp": "2026-11-10T19:06:39.349570+00:00"
   }
 ]
