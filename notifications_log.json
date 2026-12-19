@@ -1,6 +1,20 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,214Open jobs now55,617 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-19T07:06:09.440688+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "162New jobs1,452 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-19T07:06:07.803604+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Result",
     "title": "AP Police CSP Recruitment Result 2026",
     "link": "https://www.freejobalert.com/articles/ap-police-csp-recruitment-result-2026-3092188",
@@ -34984,19 +34998,5 @@
     "title": "UP Anganwadi Sant Kabir Nagar Anganwadi Sahayika Posts Online Form 2026 (112 Vacancy)",
     "link": "https://www.freejobalert.com/articles/up-anganwadi-sant-kabir-nagar-anganwadi-helper-recruitment-2026-apply-online-for-112-posts-3080223",
     "timestamp": "2026-11-11T08:36:09.695892+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "OMCL Car Technician/Commercial Technician Recruitment 2026 (300 Vacancy)",
-    "link": "https://www.freejobalert.com/articles/omcl-car-technician-commercial-technician-recruitment-2026-3080233",
-    "timestamp": "2026-11-11T08:36:08.085127+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Post Graduate (8,686 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
-    "timestamp": "2026-11-11T08:36:06.468975+00:00"
   }
 ]
