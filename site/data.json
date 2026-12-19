@@ -1,5 +1,12 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "79New jobs1,388 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-19T17:35:28.826752+00:00"
+  },
+  {
     "site": "IBPS",
     "category": "Admit Card",
     "title": "Online Main Exam Call Letter for CRP-CSA-XVI",
@@ -34991,12 +34998,5 @@
     "title": "ITI (18,787 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
     "timestamp": "2026-11-11T13:06:12.826130+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (41,148 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-11-11T13:06:11.126132+00:00"
   }
 ]
