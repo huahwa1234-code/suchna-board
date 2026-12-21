@@ -1,6 +1,27 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "Upcoming Last Date Alerts(710 jobs closing this week)View All →",
+    "link": "https://www.freejobalert.com/last-date-reminder/",
+    "timestamp": "2026-12-21T08:36:33.530776+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,135Open jobs now56,635 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-21T08:36:32.012403+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "32New jobs1,145 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-21T08:36:30.498253+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Result",
     "title": "Periyar University DUIC & ODL August Result 2026 Out",
     "link": "https://www.freejobalert.com/articles/periyar-university-duic-and-odl-august-result-2026-3092417",
@@ -34977,26 +34998,5 @@
     "title": "CBSE Class 11 Maths Exam Pattern 2027 Out",
     "link": "https://www.freejobalert.com/articles/cbse-class-11-maths-exam-pattern-2027-out-check-marks-distribution-3080491",
     "timestamp": "2026-11-12T07:06:10.642290+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Result",
-    "title": "OSSSC RI, ICDS and ARI Result 2026",
-    "link": "https://www.freejobalert.com/articles/osssc-ri-icds-and-ari-result-2026-3080507",
-    "timestamp": "2026-11-12T07:06:09.119014+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Admit Card",
-    "title": "RPSC Protection Officer Admit Card 2026 Out",
-    "link": "https://www.freejobalert.com/articles/rpsc-protection-officer-admit-card-2026-3080511",
-    "timestamp": "2026-11-12T07:06:07.622830+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Post Graduate (8,651 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
-    "timestamp": "2026-11-12T07:06:06.094757+00:00"
   }
 ]
