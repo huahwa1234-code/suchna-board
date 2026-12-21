@@ -1,5 +1,19 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,226Open jobs now57,968 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-21T13:36:13.048013+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "119New jobs2,226 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-21T13:36:11.541412+00:00"
+  },
+  {
     "site": "Sarkari Result",
     "category": "Admission",
     "title": "NTA NIFTEE Admission Exam City 2027",
@@ -34984,19 +34998,5 @@
     "title": "Diploma (41,716 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
     "timestamp": "2026-11-12T12:06:19.203100+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "10TH (31,778 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
-    "timestamp": "2026-11-12T12:06:17.670652+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Upcoming Last Date Alerts(631 jobs closing this week)View All →",
-    "link": "https://www.freejobalert.com/last-date-reminder/",
-    "timestamp": "2026-11-12T12:06:16.087426+00:00"
   }
 ]
