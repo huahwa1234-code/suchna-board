@@ -1,6 +1,41 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "PSTCL Apprentices Posts Online Form 2027 (40 Vacancy)",
+    "link": "https://www.freejobalert.com/articles/pstcl-apprentices-recruitment-2027-3092400",
+    "timestamp": "2026-12-21T06:35:52.891051+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Result",
+    "title": "SPMCIL Scorecard 2026 Out",
+    "link": "https://www.freejobalert.com/articles/spmcil-score-card-result-2026-3092401",
+    "timestamp": "2026-12-21T06:35:51.161376+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "Upcoming Last Date Alerts(709 jobs closing this week)View All →",
+    "link": "https://www.freejobalert.com/last-date-reminder/",
+    "timestamp": "2026-12-21T06:35:49.418420+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,124Open jobs now56,586 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-21T06:35:47.680530+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "21New jobs1,023 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-21T06:35:45.948349+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Admit Card",
     "title": "MRPL Fire Officer Interview Admit Card 2026",
     "link": "https://www.freejobalert.com/articles/mrpl-fire-officer-interview-admit-card-2026-3092397",
@@ -34963,40 +34998,5 @@
     "title": "BEML Non Executive Welder Final Merit list 2026",
     "link": "https://www.freejobalert.com/articles/beml-non-executive-welder-final-merit-list-2026-3080482",
     "timestamp": "2026-11-12T06:35:53.446623+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Post Graduate (8,646 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
-    "timestamp": "2026-11-12T06:35:51.914439+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Graduate (36,541 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-    "timestamp": "2026-11-12T06:35:50.379592+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "B.Tech/B.E (13,386 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
-    "timestamp": "2026-11-12T06:35:48.853403+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "ITI (19,264 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
-    "timestamp": "2026-11-12T06:35:47.332177+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "12TH (44,037 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
-    "timestamp": "2026-11-12T06:35:45.799238+00:00"
   }
 ]
