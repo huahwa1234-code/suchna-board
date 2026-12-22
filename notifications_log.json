@@ -1,6 +1,20 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,276Open jobs now57,903 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-22T14:35:41.494014+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "205New jobs3,044 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-22T14:35:39.870974+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Result",
     "title": "SECL Mining Sirdar Result 2026 OUT",
     "link": "https://www.freejobalert.com/articles/secl-mining-sirdar-result-2026-3093225",
@@ -34984,19 +34998,5 @@
     "title": "KSP Constable Result 2026",
     "link": "https://www.freejobalert.com/articles/ksp-constable-result-2026-3080766",
     "timestamp": "2026-11-13T04:36:17.596577+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Post Graduate (8,592 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
-    "timestamp": "2026-11-13T04:36:15.915721+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Graduate (37,928 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-    "timestamp": "2026-11-13T04:36:14.185835+00:00"
   }
 ]
