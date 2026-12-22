@@ -1,6 +1,27 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Admit Card",
+    "title": "SCI Junior Court Attendant Admit Card 2026",
+    "link": "https://www.freejobalert.com/articles/sci-junior-court-attendant-admit-card-2026-3092872",
+    "timestamp": "2026-12-22T07:05:47.509233+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,125Open jobs now56,078 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-22T07:05:45.920949+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "178New jobs2,546 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-22T07:05:44.331841+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Result",
     "title": "MSRLS Final Result 2026",
     "link": "https://www.freejobalert.com/articles/msrls-accounts-officer-block-functional-specialist-final-result-2026-3092861",
@@ -34977,26 +34998,5 @@
     "title": "RSBLRecruitment of Clerk (Junior Officer), Assistant Branch Manager & Assistant Manager-ITRegistration From30-Oct-2026",
     "link": "https://ibpsreg.ibps.in/rsblrsep26/",
     "timestamp": "2026-11-12T19:02:18.574515+00:00"
-  },
-  {
-    "site": "IBPS",
-    "category": "Vacancy",
-    "title": "SBIRecruitment of Specialist Cadre Officer (Assistant Manager -Engineer (Fire))Registration From04-Nov-2026",
-    "link": "https://ibpsreg.ibps.in/sbiameoct26/",
-    "timestamp": "2026-11-12T19:02:16.938584+00:00"
-  },
-  {
-    "site": "IBPS",
-    "category": "Vacancy",
-    "title": "SBIRecruitment of Specialist Cadre Officers (Manager (Security) / Deputy Manager (Security))Registration From04-Nov-2026",
-    "link": "https://ibpsreg.ibps.in/sbirscooct26/",
-    "timestamp": "2026-11-12T19:02:15.335171+00:00"
-  },
-  {
-    "site": "IBPS",
-    "category": "Vacancy",
-    "title": "JKBRecruitment of Various PostsRegistration From07-Nov-2026",
-    "link": "https://ibpsreg.ibps.in/jkbvpocto26/",
-    "timestamp": "2026-11-12T19:02:13.714288+00:00"
   }
 ]
