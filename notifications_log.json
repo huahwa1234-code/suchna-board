@@ -1,6 +1,13 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "164New jobs3,802 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-23T14:06:32.859217+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Result",
     "title": "Malkangiri KGBV Draft Merit List 2026",
     "link": "https://www.freejobalert.com/articles/malkangiri-kgbv-draft-warden-accountant-part-time-teacher-merit-list-2026-3093628",
@@ -34991,12 +34998,5 @@
     "title": "Any Graduate (37,824 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
     "timestamp": "2026-11-13T14:36:19.280179+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "B.com (6,678 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/bcom-government-jobs/",
-    "timestamp": "2026-11-13T14:36:17.753537+00:00"
   }
 ]
