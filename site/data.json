@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Vacancy",
+    "title": "2,161Open jobs now54,234 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-23T02:35:36.773480+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "212New jobs3,290 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-23T02:35:35.256092+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
     "title": "2,160Open jobs now54,231 posts",
     "link": "https://www.freejobalert.com/latest-notifications/",
     "timestamp": "2026-12-23T00:06:29.707170+00:00"
@@ -34984,19 +34998,5 @@
     "title": "B.com (6,675 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/bcom-government-jobs/",
     "timestamp": "2026-11-13T07:06:45.245441+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "B.Tech/B.E (13,201 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
-    "timestamp": "2026-11-13T07:06:43.543114+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (41,939 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-11-13T07:06:41.844935+00:00"
   }
 ]
