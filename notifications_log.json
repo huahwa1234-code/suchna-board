@@ -1,5 +1,40 @@
 [
   {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "BOMRecruitment of Generalist Officers in Scale IIRegistration From16-Dec-26",
+    "link": "https://ibpsreg.ibps.in/bomgeooct26/",
+    "timestamp": "2026-12-23T06:01:52.568412+00:00"
+  },
+  {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "RCFRecruitment of Various PostsRegistration From19-Dec-26",
+    "link": "https://ibpsreg.ibps.in/rcflvapdec26/",
+    "timestamp": "2026-12-23T06:01:51.021436+00:00"
+  },
+  {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "IPPBLRecruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I)Registration From21-Dec-26",
+    "link": "https://ibpsreg.ibps.in/ippblmay26/",
+    "timestamp": "2026-12-23T06:01:49.502222+00:00"
+  },
+  {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "NABARDRecruitment to the post of Assistant ManagerRegistration From23-Dec-26",
+    "link": "https://ibpsreg.ibps.in/nabrdamdec26/",
+    "timestamp": "2026-12-23T06:01:47.984822+00:00"
+  },
+  {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "RCFRecruitment of Operator (Chemical) TraineeRegistration From23-Dec-26",
+    "link": "https://ibpsreg.ibps.in/rcflocedec26/",
+    "timestamp": "2026-12-23T06:01:46.474600+00:00"
+  },
+  {
     "site": "FreeJobAlert",
     "category": "Result",
     "title": "University of Mumbai MA English Semester 1 NEP 2020 Result 2026",
@@ -34963,40 +34998,5 @@
     "title": "POWERGRID Trainee Engineer (Electronics) Online Form 2026 (33 Vacancy)",
     "link": "https://www.freejobalert.com/articles/powergrid-trainee-engineer-electronics-recruitment-2026-3080902",
     "timestamp": "2026-11-13T09:36:01.211619+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Post Graduate (8,808 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
-    "timestamp": "2026-11-13T09:35:59.608112+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Graduate (37,554 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-    "timestamp": "2026-11-13T09:35:58.014572+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "B.Tech/B.E (13,236 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
-    "timestamp": "2026-11-13T09:35:56.416241+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (41,948 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-11-13T09:35:54.822465+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "10TH (32,944 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
-    "timestamp": "2026-11-13T09:35:53.221635+00:00"
   }
 ]
