@@ -1,5 +1,19 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,428Open jobs now78,270 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-24T16:06:41.209959+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "196New jobs15,098 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-24T16:06:39.423179+00:00"
+  },
+  {
     "site": "Sarkari Result",
     "category": "Vacancy",
     "title": "IBPS Probationary Officer PO 16th Vacancy Increase",
@@ -34984,19 +34998,5 @@
     "title": "UPESSC Assistant Professor Admit Card 2026 Out",
     "link": "https://www.freejobalert.com/articles/upessc-assistant-professor-admit-card-2026-3081342",
     "timestamp": "2026-11-16T06:07:03.562494+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Admit Card",
-    "title": "CISF Constable Fire, Tradesmen, Driver Admit Card 2026",
-    "link": "https://www.freejobalert.com/articles/cisf-constable-fire-tradesmen-driver-admit-card-2026-3081345",
-    "timestamp": "2026-11-16T06:07:01.847527+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Post Graduate (8,544 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
-    "timestamp": "2026-11-16T06:07:00.070782+00:00"
   }
 ]
