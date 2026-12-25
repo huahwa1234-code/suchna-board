@@ -1,5 +1,19 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,326Open jobs now76,588 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-25T14:36:07.359501+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "46New jobs1,003 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-25T14:36:05.608064+00:00"
+  },
+  {
     "site": "Sarkari Result",
     "category": "Admission",
     "title": "AWES Army Public School CET Admission Online Form 2027",
@@ -34984,19 +34998,5 @@
     "title": "Upcoming Last Date Alerts(760 jobs closing this week)View All →",
     "link": "https://www.freejobalert.com/last-date-reminder/",
     "timestamp": "2026-11-16T12:06:21.286813+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Result",
-    "title": "IBPS PO Mains Result 2026 Soon",
-    "link": "https://www.freejobalert.com/articles/ibps-po-mains-result-2026-3081498",
-    "timestamp": "2026-11-16T11:36:51.731348+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Result",
-    "title": "Kerala PSC Fitter Result 2026",
-    "link": "https://www.freejobalert.com/articles/kerala-psc-fitter-result-2026-3081512",
-    "timestamp": "2026-11-16T11:36:50.246070+00:00"
   }
 ]
