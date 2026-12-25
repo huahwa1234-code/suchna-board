@@ -1,5 +1,19 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,318Open jobs now76,565 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-25T08:31:16.705739+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "153New jobs6,446 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-25T08:31:14.941818+00:00"
+  },
+  {
     "site": "Sarkari Result",
     "category": "Admission",
     "title": "KIITEE Admission 2027 Entrance Exam Online Form",
@@ -34984,19 +34998,5 @@
     "title": "Upcoming Last Date Alerts(757 jobs closing this week)View All →",
     "link": "https://www.freejobalert.com/last-date-reminder/",
     "timestamp": "2026-11-16T10:36:03.586279+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Post Graduate (8,565 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
-    "timestamp": "2026-11-16T10:06:01.863921+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Graduate (37,386 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-    "timestamp": "2026-11-16T10:06:00.230642+00:00"
   }
 ]
