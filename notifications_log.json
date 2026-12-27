@@ -1,6 +1,13 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "73New jobs1,651 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-27T03:35:42.738178+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Answer Key",
     "title": "JTET Answer Key 2026 Out",
     "link": "https://www.freejobalert.com/articles/jtet-answer-key-2026-3093515",
@@ -34991,12 +34998,5 @@
     "title": "B.Tech/B.E (12,639 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
     "timestamp": "2026-11-17T09:36:26.263683+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (41,423 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-11-17T09:36:24.577877+00:00"
   }
 ]
