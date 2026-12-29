@@ -1,6 +1,34 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Result",
+    "title": "SOF IEO Result 2026-27",
+    "link": "https://www.freejobalert.com/articles/sof-ieo-result-2026-27-3094783",
+    "timestamp": "2026-12-29T07:36:03.020505+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Admit Card",
+    "title": "RRB NTPC Undergraduate Admit Card 2026 Out",
+    "link": "https://www.freejobalert.com/articles/rrb-ntpc-undergraduate-admit-card-2026-3093803",
+    "timestamp": "2026-12-29T07:36:01.216669+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,146Open jobs now1,11,605 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-29T07:35:58.310220+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "125New jobs5,178 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-29T07:35:56.591462+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Answer Key",
     "title": "CISF ASI Paramedical Answer Key 2026 Out",
     "link": "https://www.freejobalert.com/articles/cisf-asi-paramedical-answer-key-2026-3094772",
@@ -34970,33 +34998,5 @@
     "title": "BHU Group A, B and C Posts Online Form 2026 (633 Vacancy)",
     "link": "https://www.freejobalert.com/articles/bhu-recruitment-2026-apply-online-for-601-group-a-b-and-c-posts-3082050",
     "timestamp": "2026-11-18T12:36:16.194495+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Admit Card",
-    "title": "HP TET Admit Card 2026",
-    "link": "https://www.freejobalert.com/articles/hp-tet-admit-card-2026-released-3082337",
-    "timestamp": "2026-11-18T12:36:14.635285+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Post Graduate (8,608 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
-    "timestamp": "2026-11-18T12:36:13.112755+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Graduate (37,253 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-    "timestamp": "2026-11-18T12:36:11.589987+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "B.Tech/B.E (14,671 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
-    "timestamp": "2026-11-18T12:36:09.977559+00:00"
   }
 ]
