@@ -1,6 +1,62 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Result",
+    "title": "BSAEU Result 2026 Out",
+    "link": "https://www.freejobalert.com/articles/bsaeu-result-2026-out-check-bed-and-med-results-3095200",
+    "timestamp": "2026-12-30T10:35:48.846919+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Syllabus",
+    "title": "KEA RTO Motor Vehicle Inspector Syllabus 2026",
+    "link": "https://www.freejobalert.com/articles/kea-rto-motor-vehicle-inspector-syllabus-3095218",
+    "timestamp": "2026-12-30T10:35:47.288784+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Result",
+    "title": "Mumbai Police Constable Provisional Selection List 2026",
+    "link": "https://www.freejobalert.com/articles/mumbai-police-constable-provisional-selection-list-2026-3095201",
+    "timestamp": "2026-12-30T10:35:45.745518+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Result",
+    "title": "Sukma NHM CHO Final Merit List 2026 Out",
+    "link": "https://www.freejobalert.com/articles/sukma-nhm-nursing-officer-final-merit-list-2026-3095221",
+    "timestamp": "2026-12-30T10:35:44.227056+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Result",
+    "title": "VNSGU Non Teaching Result 2026",
+    "link": "https://www.freejobalert.com/articles/vnsgu-non-teaching-assistant-librarian-result-2026-3095223",
+    "timestamp": "2026-12-30T10:35:42.687696+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Admit Card",
+    "title": "CGPSC State Service Interview Call Letter 2026",
+    "link": "https://www.freejobalert.com/articles/cgpsc-state-service-interview-call-letter-2026-3095212",
+    "timestamp": "2026-12-30T10:35:41.126203+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,229Open jobs now1,24,080 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-30T10:35:39.535911+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "157New jobs15,885 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-30T10:35:37.990991+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Vacancy",
     "title": "Upcoming Last Date Alerts(910 jobs closing this week)View All →",
     "link": "https://www.freejobalert.com/last-date-reminder/",
@@ -34942,61 +34998,5 @@
     "title": "Schedule for Recruitment Tests and Interviews",
     "link": "https://upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/",
     "timestamp": "2026-11-19T12:02:04.335328+00:00"
-  },
-  {
-    "site": "UPSC",
-    "category": "Vacancy",
-    "title": "Recruitment Tests",
-    "link": "https://upsc.gov.in",
-    "timestamp": "2026-11-19T12:02:02.810105+00:00"
-  },
-  {
-    "site": "UPSC",
-    "category": "Vacancy",
-    "title": "Recruitment cases kept on hold on account of Pending Litigations",
-    "link": "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
-    "timestamp": "2026-11-19T12:02:01.296679+00:00"
-  },
-  {
-    "site": "UPSC",
-    "category": "Result",
-    "title": "Results",
-    "link": "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/results/",
-    "timestamp": "2026-11-19T12:01:59.680718+00:00"
-  },
-  {
-    "site": "UPSC",
-    "category": "Vacancy",
-    "title": "Status of Recruitment Cases (Advertisement-wise)",
-    "link": "https://upsc.gov.in",
-    "timestamp": "2026-11-19T12:01:58.091496+00:00"
-  },
-  {
-    "site": "UPSC",
-    "category": "Vacancy",
-    "title": "Online Recruitment Application (ORA)open_in_new",
-    "link": "https://upsconline.nic.in/",
-    "timestamp": "2026-11-19T12:01:56.570593+00:00"
-  },
-  {
-    "site": "UPSC",
-    "category": "Vacancy",
-    "title": "Recruitment cases kept on hold on account of Pending Litigations",
-    "link": "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
-    "timestamp": "2026-11-19T12:01:55.049239+00:00"
-  },
-  {
-    "site": "UPSC",
-    "category": "Result",
-    "title": "Results",
-    "link": "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/results/",
-    "timestamp": "2026-11-19T12:01:53.513718+00:00"
-  },
-  {
-    "site": "UPSC",
-    "category": "Vacancy",
-    "title": "Status of Lateral Recruitment Cases (Advertisement-wise)",
-    "link": "https://upsc.gov.in",
-    "timestamp": "2026-11-19T12:01:51.997116+00:00"
   }
 ]
