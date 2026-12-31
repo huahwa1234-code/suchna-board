@@ -1,6 +1,20 @@
 [
   {
     "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "2,243Open jobs now1,29,051 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2026-12-31T12:06:08.885479+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "147New jobs9,380 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2026-12-31T12:06:07.306583+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
     "category": "Result",
     "title": "Vikarabad AYUSH Final Merit List 2026",
     "link": "https://www.freejobalert.com/articles/vikarabad-ayush-yoga-professional-psychosocial-counsellor-final-merit-list-2026-3095624",
@@ -34984,19 +34998,5 @@
     "title": "B.Tech/B.E (13,980 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
     "timestamp": "2026-11-20T08:35:54.453134+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "10TH (26,686 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
-    "timestamp": "2026-11-20T08:35:52.737044+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Answer Key",
-    "title": "GSSSB Pharmacist / Compounder (Ayurved) Final Answer Key 2026",
-    "link": "https://www.freejobalert.com/articles/gsssb-pharmacist-compounder-ayurved-final-answer-key-2026-3083005",
-    "timestamp": "2026-11-20T08:06:13.634567+00:00"
   }
 ]
