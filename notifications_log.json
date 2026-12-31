@@ -1,5 +1,33 @@
 [
   {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "UIICLRecruitment of AssistantRegistration From26-Dec-2026",
+    "link": "https://ibpsreg.ibps.in/uiiclajul26/",
+    "timestamp": "2026-12-31T07:31:41.033682+00:00"
+  },
+  {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "OICLRecruitment of 596 Administrative Officers (Scale-I)Registration From29-Dec-2026",
+    "link": "https://ibpsreg.ibps.in/oiclaoapr26/",
+    "timestamp": "2026-12-31T07:31:39.332732+00:00"
+  },
+  {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "NABFIDRecruitment of Officers (Senior Analyst Grade) on Fixed Term Basis (On Contract)Registration From31-Dec-2026",
+    "link": "https://ibpsreg.ibps.in/naboftnov26/",
+    "timestamp": "2026-12-31T07:31:37.555161+00:00"
+  },
+  {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "NABFIDRecruitment of Officers (Senior Analyst Grade) On Full Term (Regular Basis)Registration From31-Dec-2026",
+    "link": "https://ibpsreg.ibps.in/nabsagnov26/",
+    "timestamp": "2026-12-31T07:31:35.817208+00:00"
+  },
+  {
     "site": "FreeJobAlert",
     "category": "Result",
     "title": "Rajasthan University LL.B. 2nd Year (Academic) New Scheme Result 2026",
@@ -34970,33 +34998,5 @@
     "title": "RGPV Result 2026 Out",
     "link": "https://www.freejobalert.com/articles/rgpv-result-2026-out-check-ug-and-pg-result-online-3082938",
     "timestamp": "2026-11-20T06:06:16.117360+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Result",
-    "title": "NBEMS Diploma Final Theory Result 2026 Out",
-    "link": "https://www.freejobalert.com/articles/nbems-diploma-final-theory-result-2026-out-download-pdf-online-3082920",
-    "timestamp": "2026-11-20T06:06:14.518802+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Graduate (36,943 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-    "timestamp": "2026-11-20T06:06:12.922495+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "B.Tech/B.E (13,974 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
-    "timestamp": "2026-11-20T06:06:11.325611+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (36,705 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-11-20T06:06:09.743960+00:00"
   }
 ]
