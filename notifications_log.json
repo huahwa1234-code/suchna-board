@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Vacancy",
+    "title": "1,962Open jobs now1,20,414 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2027-01-01T15:05:55.274862+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "116New jobs1,517 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2027-01-01T15:05:53.674912+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
     "title": "1,959Open jobs now1,20,409 posts",
     "link": "https://www.freejobalert.com/latest-notifications/",
     "timestamp": "2027-01-01T14:36:02.640791+00:00"
@@ -34984,19 +34998,5 @@
     "title": "ITI (18,485 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
     "timestamp": "2026-11-20T18:35:51.216768+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (37,177 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-11-20T18:35:49.697285+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "12TH (44,273 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
-    "timestamp": "2026-11-20T18:35:48.177999+00:00"
   }
 ]
