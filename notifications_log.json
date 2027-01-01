@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Vacancy",
+    "title": "1,975Open jobs now1,20,460 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2027-01-01T17:35:41.248227+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "123New jobs1,054 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2027-01-01T17:35:39.675597+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
     "title": "1,973Open jobs now1,20,455 posts",
     "link": "https://www.freejobalert.com/latest-notifications/",
     "timestamp": "2027-01-01T17:05:45.453591+00:00"
@@ -34984,19 +34998,5 @@
     "title": "Diploma (37,348 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
     "timestamp": "2026-11-20T23:36:00.976892+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "SFIO Various Posts Offline Form 2027 (42 Vacancy)",
-    "link": "https://www.freejobalert.com/articles/sfio-recruitment-2027-joint-director-deputy-director-3083344",
-    "timestamp": "2026-11-20T21:36:01.173559+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Graduate (36,985 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-    "timestamp": "2026-11-20T21:35:59.597577+00:00"
   }
 ]
