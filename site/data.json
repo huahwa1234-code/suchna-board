@@ -1,5 +1,19 @@
 [
   {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "Apply Online for Various Posts in IBPS",
+    "link": "https://ibpsreg.ibps.in/ibpsvapdec26/",
+    "timestamp": "2027-01-01T01:31:48.689348+00:00"
+  },
+  {
+    "site": "IBPS",
+    "category": "Vacancy",
+    "title": "Advertisement for Direct Recruitment of Professor & Deputy Manager - AI Application Developer on Regular Basis in IBPS",
+    "link": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
+    "timestamp": "2027-01-01T01:31:46.977803+00:00"
+  },
+  {
     "site": "FreeJobAlert",
     "category": "Vacancy",
     "title": "1,856Open jobs now1,19,445 posts",
@@ -34984,19 +34998,5 @@
     "title": "Any Graduate (37,103 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
     "timestamp": "2026-11-20T11:36:28.874663+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "B.Tech/B.E (14,020 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
-    "timestamp": "2026-11-20T11:36:27.356780+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (36,937 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-11-20T11:36:25.785108+00:00"
   }
 ]
