@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Vacancy",
+    "title": "1,907Open jobs now1,19,948 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2027-01-01T10:05:52.897870+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "114New jobs2,821 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2027-01-01T10:05:51.304862+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
     "title": "1,898Open jobs now1,19,925 posts",
     "link": "https://www.freejobalert.com/latest-notifications/",
     "timestamp": "2027-01-01T09:35:59.591969+00:00"
@@ -34984,19 +34998,5 @@
     "title": "DHS Staff Nurse Offline Form 2026 (56 Vacancy)",
     "link": "https://www.freejobalert.com/articles/dhs-staff-nurse-recruitment-2026-3083290",
     "timestamp": "2026-11-20T14:06:10.917537+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "B.Tech/B.E (14,058 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
-    "timestamp": "2026-11-20T14:06:09.359565+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Diploma (37,288 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
-    "timestamp": "2026-11-20T14:06:07.632941+00:00"
   }
 ]
