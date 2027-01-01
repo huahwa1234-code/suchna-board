@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Vacancy",
+    "title": "1,902Open jobs now1,19,547 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2027-01-01T22:05:45.071714+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "122New jobs1,029 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2027-01-01T22:05:43.445427+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
     "title": "122New jobs1,023 posts · last 24 hrs",
     "link": "https://www.freejobalert.com/new-updates/",
     "timestamp": "2027-01-01T21:36:11.333190+00:00"
@@ -34984,19 +34998,5 @@
     "title": "Atal Awasiya School Prayagraj Class 6th, 9th Admissions 2026",
     "link": "https://www.sarkariresult.com/2026/atal-samiti-prayagraj-nov-2026/",
     "timestamp": "2026-11-21T04:06:25.678138+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Syllabus",
-    "title": "UPPSC Civil Judge PCS J Pre Mains Syllabus 2026",
-    "link": "https://www.sarkariresult.com/2026/uppsc-civil-judge-pcs-j-nov-26/",
-    "timestamp": "2026-11-21T04:06:23.929361+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Result",
-    "title": "IBPS PO 16th Mains Exam Result 2026",
-    "link": "https://www.sarkariresult.com/2026/ibps-po-xvi-mt-june26/",
-    "timestamp": "2026-11-21T04:06:22.184779+00:00"
   }
 ]
