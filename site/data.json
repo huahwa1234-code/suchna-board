@@ -1,5 +1,19 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "1,967Open jobs now1,20,428 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2027-01-01T15:36:13.583334+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "117New jobs1,219 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2027-01-01T15:36:12.072561+00:00"
+  },
+  {
     "site": "UPPSC",
     "category": "Result",
     "title": "01 Feb2027RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) / ASSISTANT PROFESSOR GENERAL SURGERY, S-08/56...",
@@ -34984,19 +34998,5 @@
     "title": "DHS Salem Various Posts Offline Form 2026 (100 Vacancy)",
     "link": "https://www.freejobalert.com/articles/dhs-salem-recruitment-2026-contract-staff-nurse-3083336",
     "timestamp": "2026-11-20T18:35:57.391559+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Post Graduate (8,301 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
-    "timestamp": "2026-11-20T18:35:55.860189+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "B.com (6,400 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/bcom-government-jobs/",
-    "timestamp": "2026-11-20T18:35:54.318993+00:00"
   }
 ]
