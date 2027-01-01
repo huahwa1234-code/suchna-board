@@ -1,5 +1,19 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "1,858Open jobs now1,19,449 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2027-01-01T02:06:01.179677+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "135New jobs7,125 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2027-01-01T02:05:59.615707+00:00"
+  },
+  {
     "site": "IBPS",
     "category": "Vacancy",
     "title": "Apply Online for Various Posts in IBPS",
@@ -34984,19 +34998,5 @@
     "title": "IBPS CRP PO MT XVI Mains Result 2026",
     "link": "https://www.freejobalert.com/articles/ibps-crp-po-mt-xvi-mains-result-2026-3083148",
     "timestamp": "2026-11-20T11:36:31.921412+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "NABARD JPA, SPA Online Form 2026 (24 Vacancy)",
-    "link": "https://www.freejobalert.com/articles/nabard-recruitment-2026-junior-project-associate-3083147",
-    "timestamp": "2026-11-20T11:36:30.407393+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Any Graduate (37,103 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-    "timestamp": "2026-11-20T11:36:28.874663+00:00"
   }
 ]
