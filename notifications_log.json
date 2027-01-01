@@ -1,5 +1,19 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "1,913Open jobs now1,19,960 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2027-01-01T11:06:18.271976+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "109New jobs2,712 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2027-01-01T11:06:16.766167+00:00"
+  },
+  {
     "site": "Sarkari Result",
     "category": "Result",
     "title": "CISF Constable / Driver 2024 Result 2026",
@@ -34984,19 +34998,5 @@
     "title": "12TH (44,300 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
     "timestamp": "2026-11-20T14:36:14.623378+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "10TH (26,841 Jobs)",
-    "link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
-    "timestamp": "2026-11-20T14:36:12.927011+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Vacancy",
-    "title": "Thanjavur District Health Society Staff Nurse Offline Form 2026 (127 Vacancy)",
-    "link": "https://www.freejobalert.com/articles/thanjavur-district-health-society-staff-nurse-recruitment-2026-3083279",
-    "timestamp": "2026-11-20T14:06:15.767466+00:00"
   }
 ]
