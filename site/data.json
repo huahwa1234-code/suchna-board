@@ -1,5 +1,19 @@
 [
   {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "1,911Open jobs now1,37,925 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2027-01-02T19:35:51.872716+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "61New jobs8,491 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2027-01-02T19:35:50.401223+00:00"
+  },
+  {
     "site": "Sarkari Result",
     "category": "Admission",
     "title": "UP RTE 2027 Admissions Apply Online",
@@ -34984,19 +34998,5 @@
     "title": "United India Insurance UIIC AO Mains Admit Card 2026",
     "link": "https://www.sarkariresult.com/2026/uiic-ao-sep26/",
     "timestamp": "2026-11-21T17:06:49.415466+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Result",
-    "title": "UPSSSC Computer Operator Eligibility Result 2026",
-    "link": "https://www.sarkariresult.com/2026/upsssc-computer-operator-sept26/",
-    "timestamp": "2026-11-21T17:06:47.701171+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Result",
-    "title": "UPSSSC Veterinary Pharmacist Eligibility Result 2026",
-    "link": "https://www.sarkariresult.com/2026/upsssc-veterinary-18-exam-2026/",
-    "timestamp": "2026-11-21T17:06:45.979705+00:00"
   }
 ]
