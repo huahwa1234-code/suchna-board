@@ -2,6 +2,20 @@
   {
     "site": "FreeJobAlert",
     "category": "Vacancy",
+    "title": "1,926Open jobs now1,31,416 posts",
+    "link": "https://www.freejobalert.com/latest-notifications/",
+    "timestamp": "2027-01-02T09:05:51.631250+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
+    "title": "108New jobs2,167 posts · last 24 hrs",
+    "link": "https://www.freejobalert.com/new-updates/",
+    "timestamp": "2027-01-02T09:05:50.105647+00:00"
+  },
+  {
+    "site": "FreeJobAlert",
+    "category": "Vacancy",
     "title": "107New jobs2,220 posts · last 24 hrs",
     "link": "https://www.freejobalert.com/new-updates/",
     "timestamp": "2027-01-02T08:35:42.828972+00:00"
@@ -34984,19 +34998,5 @@
     "title": "Diploma (37,484 Jobs)",
     "link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
     "timestamp": "2026-11-21T07:06:17.551096+00:00"
-  },
-  {
-    "site": "Sarkari Result",
-    "category": "Admit Card",
-    "title": "DAV Staff Recruitment for Admit Card Available 2026",
-    "link": "https://www.sarkariresult.com/2026/dav-staff-teaching-non-teaching-oct26/",
-    "timestamp": "2026-11-21T07:06:14.219990+00:00"
-  },
-  {
-    "site": "FreeJobAlert",
-    "category": "Admit Card",
-    "title": "CLAT Admit Card 2027 Out",
-    "link": "https://www.freejobalert.com/articles/clat-admit-card-2027-out-download-link-and-exam-date-online-3083387",
-    "timestamp": "2026-11-21T06:36:02.110365+00:00"
   }
 ]
